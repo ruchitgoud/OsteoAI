@@ -110,4 +110,5 @@ Training accuracy reaches about 94% while validation accuracy levels off near 83
 
 ## ⚠️ Disclaimer
 
-This project is for research and educational purposes only. It is not a certified medical device and must not replace diagnosis by a qualified clinician.
+This project is for research and educational purposes only. It is not a certified medical device and must not replace diagnosis by a qualified medical professional.
+The system is intended as an AI-assisted screening tool, not a replacement for diagnosis by Doctor.
