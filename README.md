@@ -79,18 +79,20 @@ Training accuracy reaches about 94% while validation accuracy levels off near 83
 
 ## 🖥️ Screenshots
 
-### Home
-![Home page](assets/home.png)
-
-### Prediction
-![Prediction page](assets/prediction.png)
-
-### Training Dashboard
-![Training dashboard](assets/training.png)
-
-### EDA Dashboard
-![EDA dashboard](assets/eda.png)
-
+<table>
+<tr>
+<td width="50%" align="center"><b>Login</b><br><br><img src="assets/Login.png" width="100%"></td>
+<td width="50%" align="center"><b>Home</b><br><br><img src="assets/Home.png" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Training</b><br><br><img src="assets/Training Dashboard.png" width="100%"></td>
+<td width="50%" align="center"><b>EDA Analysis</b><br><br><img src="assets/EDA Dashboard.png" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Result-1</b><br><br><img src="assets/Prediction.png" width="100%"></td>
+<td width="50%" align="center"><b>Result-2</b><br><br><img src="assets/Prediction1.png" width="100%"></td>
+</tr>
+</table>
 
 ## Usage
 
