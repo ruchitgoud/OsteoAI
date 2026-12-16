@@ -16,21 +16,21 @@ Classifies knee X-ray images as **Normal**, **Osteopenia** or **Osteoporosis**, 
 
 ---
 
-## 📖 Overview
+## Overview
 
 Manual reading of knee X-rays for bone density loss is time-consuming and needs expert analysis. OsteoAI automates a first assessment using **DenseNet121 transfer learning** with medical image preprocessing, and presents the results in an end-to-end web application.
 
-## ✨ Features
+## Features
 
-- 🔐 User registration and login
-- 🧠 Model training from the web interface
-- 📊 Exploratory data analysis (class distribution and sample images)
-- 🩻 Real-time prediction from an uploaded X-ray (JPG, JPEG, PNG)
-- 📈 Confidence scores, class probabilities and medical recommendations
-- 💾 Metrics (accuracy, precision, recall, F1, AUC, confusion matrix) saved as JSON
-- 📦 Trained model saved in `.keras` and `.h5` formats
+- User registration and login
+- Model training from the web interface
+- Exploratory data analysis (class distribution and sample images)
+- Real-time prediction from an uploaded X-ray (JPG, JPEG, PNG)
+- Confidence scores, class probabilities and medical recommendations
+- Metrics (accuracy, precision, recall, F1, AUC, confusion matrix) saved as JSON
+- Trained model saved in `.keras` and `.h5` formats
 
-## ⚙️ Pipeline
+## Pipeline
 
 ```mermaid
 flowchart LR
@@ -45,7 +45,7 @@ flowchart LR
 
 Training uses a stratified train-test split and class balancing.
 
-## 🗂️ Dataset
+## Dataset
 
 1,860 knee X-ray images in 3 classes.
 
@@ -57,7 +57,7 @@ Training uses a stratified train-test split and class balancing.
 
 ![Class distribution](assets/class_distribution.png)
 
-## 📈 Results
+## Results
 
 **Best model: DenseNet121**
 
@@ -92,14 +92,14 @@ Training accuracy reaches about 94% while validation accuracy levels off near 83
 ![EDA dashboard](assets/eda.png)
 
 
-## 🧭 Usage
+## Usage
 
 1. Register and log in.
 2. Explore the dataset on the **EDA** page.
 3. Train the model on the **Training** page.
 4. Upload a knee X-ray on the **Prediction** page and click **Predict Disease**.
 
-## 🔮 Future Work
+## Future Work
 
 - Grad-CAM visualization
 - Vision Transformer integration
