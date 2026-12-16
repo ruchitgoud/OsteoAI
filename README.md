@@ -1,6 +1,8 @@
 <div align="center">
 
-# OsteoAI
+
+    
+# 🦴 OsteoAI
 
 ### Hybrid Deep Learning Framework for Knee Osteoporosis Diagnosis
 
